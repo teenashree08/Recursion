@@ -1,0 +1,32 @@
+public class Main {
+
+    // Function 1: Check whether number is prime
+    static boolean isPrime(int n) {
+        if (n < 2)
+            return false;
+
+        for (int i = 2; i < n; i++) {
+            if (n % i == 0)
+                return false;
+        }
+
+        return true;
+    }
+
+    // Function 2: Add all prime numbers
+    static int add() {
+        int sum = 0;
+
+        for (int i = 2; i <= 100; i++) {
+            if (isPrime(i)) {
+                sum = sum + i;
+            }
+        }
+
+        return sum;
+    }
+
+    public static void main(String[] args) {
+        System.out.println("Sum of prime numbers from 2 to 100 = " + add());
+    }
+}
